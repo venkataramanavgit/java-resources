@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Java Hidden Gems – Backend Interview Mastery</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #f9fafb;
+      color: #1f2937;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111827;
+      color: #fff;
+      padding: 24px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    header p {
+      margin-top: 8px;
+      color: #d1d5db;
+      max-width: 900px;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 32px auto;
+      padding: 0 24px;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    section h2 {
+      border-left: 6px solid #2563eb;
+      padding-left: 12px;
+      color: #111827;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 20px;
+      margin-top: 16px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-size: 20px;
+    }
+
+    .card a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .meta {
+      font-size: 14px;
+      color: #6b7280;
+      margin: 8px 0 12px;
+    }
+
+    ul {
+      margin-top: 8px;
+      padding-left: 20px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #e5e7eb;
+      color: #111827;
+      font-size: 12px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      margin-right: 6px;
+      margin-top: 6px;
+    }
+
+    footer {
+      background: #f3f4f6;
+      padding: 20px;
+      text-align: center;
+      font-size: 14px;
+      color: #6b7280;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Java Hidden Gems – Backend Interview Mastery</h1>
+  <p>
+    Curated, topic-wise list of high-quality, non-mainstream Java articles to crack
+    remote backend interviews (3+ years experience). Focused on JVM, concurrency,
+    performance, Spring internals, and system design.
+  </p>
+</header>
+
+<main>
+
+  <!-- Collections -->
+  <section>
+    <h2>Java Collections & Generics Internals</h2>
+    <div class="card">
+      <h3>
+        <a href="https://blog.nashtechglobal.com/how-does-hashmap-works-internally/" target="_blank">
+          How HashMap Works Internally in Java
+        </a>
+      </h3>
+      <div class="meta">Aditya K. Singh · 2021 · Level: Intermediate · ⏱ 15 min</div>
+      <p><strong>Why it’s a hidden gem:</strong> Explains HashMap internals with diagrams and real code.</p>
+      <ul>
+        <li>Bucket array & collision handling</li>
+        <li>Hashing and resizing logic</li>
+        <li>Linked list → tree conversion</li>
+      </ul>
+      <p><strong>Takeaway:</strong> Understand how HashMap truly stores and retrieves data.</p>
+      <span class="tag">#HashMap</span>
+      <span class="tag">#Collections</span>
+      <span class="tag">#Internals</span>
+    </div>
+  </section>
+
+  <!-- Concurrency -->
+  <section>
+    <h2>Concurrency & Multithreading</h2>
+    <div class="card">
+      <h3>
+        <a href="https://concurrencydeepdives.com/guide-completable-future/" target="_blank">
+          A Guide to CompletableFuture
+        </a>
+      </h3>
+      <div class="meta">Concurrency Deep Dives · 2024 · Level: Advanced · ⏱ 25 min</div>
+      <p><strong>Why it’s a hidden gem:</strong> Real-world async patterns explained clearly.</p>
+      <ul>
+        <li>Async chaining & composition</li>
+        <li>Error handling strategies</li>
+        <li>Executor behavior</li>
+      </ul>
+      <p><strong>Takeaway:</strong> Write non-blocking, scalable async Java code.</p>
+      <span class="tag">#Concurrency</span>
+      <span class="tag">#CompletableFuture</span>
+      <span class="tag">#Async</span>
+    </div>
+  </section>
+
+  <!-- JMM -->
+  <section>
+    <h2>Java Memory Model (JMM)</h2>
+    <div class="card">
+      <h3>
+        <a href="https://shipilev.net/blog/2016/close-encounters-of-jmm-kind/" target="_blank">
+          Close Encounters of the Java Memory Model Kind
+        </a>
+      </h3>
+      <div class="meta">Aleksey Shipilev · 2016 · Level: Advanced · ⏱ 30 min</div>
+      <p><strong>Why it’s a hidden gem:</strong> Written by a JVM engineer, myth-busting article.</p>
+      <ul>
+        <li>Happens-before rules</li>
+        <li>Reordering & visibility</li>
+        <li>Volatile misconceptions</li>
+      </ul>
+      <p><strong>Takeaway:</strong> Learn why race conditions behave “unexpectedly”.</p>
+      <span class="tag">#JMM</span>
+      <span class="tag">#Concurrency</span>
+      <span class="tag">#Volatile</span>
+    </div>
+  </section>
+
+  <!-- GC -->
+  <section>
+    <h2>Garbage Collection & JVM Tuning</h2>
+    <div class="card">
+      <h3>
+        <a href="https://www.datadoghq.com/blog/understanding-java-gc/" target="_blank">
+          A Deep Dive into Java Garbage Collectors
+        </a>
+      </h3>
+      <div class="meta">Datadog · 2020 · Level: Intermediate · ⏱ 20 min</div>
+      <ul>
+        <li>Generational GC concepts</li>
+        <li>G1, CMS, ZGC overview</li>
+        <li>Latency vs throughput tradeoffs</li>
+      </ul>
+      <p><strong>Takeaway:</strong> Choose the right GC for your workload.</p>
+      <span class="tag">#GC</span>
+      <span class="tag">#JVM</span>
+    </div>
+  </section>
+
+  <!-- JVM Internals -->
+  <section>
+    <h2>JVM Internals</h2>
+    <div class="card">
+      <h3>
+        <a href="https://www.cesarsotovalero.net/blog/how-the-jvm-executes-java-code.html" target="_blank">
+          How the JVM Executes Java Code
+        </a>
+      </h3>
+      <div class="meta">Cesar Sotovalero · 2021 · Level: Intermediate · ⏱ 20 min</div>
+      <ul>
+        <li>Class loading phases</li>
+        <li>Linking & initialization</li>
+        <li>Execution lifecycle</li>
+      </ul>
+      <p><strong>Takeaway:</strong> Understand what happens before `main()` runs.</p>
+      <span class="tag">#JVM</span>
+      <span class="tag">#ClassLoader</span>
+    </div>
+  </section>
+
+  <!-- Profiling -->
+  <section>
+    <h2>Performance Profiling</h2>
+    <div class="card">
+      <h3>
+        <a href="https://krzysztofslusarski.github.io/2022/12/12/async-manual.html" target="_blank">
+          Async-Profiler Manual by Use Cases
+        </a>
+      </h3>
+      <div class="meta">Krzysztof Slusarski · 2022 · Level: Advanced · ⏱ 30 min</div>
+      <ul>
+        <li>CPU & memory flame graphs</li>
+        <li>Lock contention profiling</li>
+        <li>JFR integration</li>
+      </ul>
+      <p><strong>Takeaway:</strong> Find real performance bottlenecks in production apps.</p>
+      <span class="tag">#Profiling</span>
+      <span class="tag">#Performance</span>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  Built for serious Java backend engineers · Self-study & interview focused
+</footer>
+
+</body>
+</html>
